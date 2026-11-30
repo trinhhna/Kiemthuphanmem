@@ -1,0 +1,10 @@
+public class NumberUtils {
+    public int sumPositives(int[] numbers) {
+        if (numbers == null || numbers.length == 0) return -1;
+        int sum = 0;
+        for (int num : numbers) {
+            if (num > 0) sum += num;
+        }
+        return sum;
+    }
+}
